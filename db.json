@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Yaqut",
+      "age": 19,
+      "email": "yaqutrslbyl@gmail.com",
+      "password": "4459"
+    },
+    {
+      "id": "2",
+      "username": "Jasmin",
+      "age": 24,
+      "email": "jasminstepphen@gmail.com",
+      "password": "4459"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "sema",
+      "description": "sunny day",
+      "image": "https://i.ytimg.com/vi/LOfNdeTs6UQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFAgWChlMA8=&amp;rs=AOn4CLATUwiVeMY4OV2gVAD1-NPefopLqg"
+    },
+    {
+      "id": "2",
+      "title": "kosmos",
+      "description": "venera",
+      "image": "https://avatars.mds.yandex.net/i?id=6b280595a168fc16be4ee41e66e86f60_l-11845750-images-thumbs&n=13"
+    },
+    {
+      "id": "283b",
+      "title": "ddf",
+      "description": "cf",
+      "image": "gg"
+    },
+    {
+      "id": "0a93",
+      "title": "idjassd",
+      "description": "df",
+      "image": "d"
+    }
+  ]
+}

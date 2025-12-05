@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users & Posts</title>
+    <script defer src="app.js"></script>
+    <style>
+        .card {
+            border: 1px solid gray;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <div id="userForm" style="display: flex; flex-direction: column; width: 50%;">
+        <input id="userName" placeholder="Name">
+        <input id="age" placeholder="Age">
+        <input id="email" placeholder="Email">
+        <input id="password" placeholder="Password">
+        <button id="saveUser">Save User</button>
+    </div>
+
+    
+    <div id="userCards"></div>
+
+    <hr>
+
+    
+    <div id="postForm" style="display: flex; flex-direction: column; width: 50%;">
+        <input id="title" placeholder="Title">
+        <input id="description" placeholder="Description">
+        <input id="image" placeholder="Image URL">
+        <button id="savePost">Save Post</button>
+    </div>
+
+    
+    <div id="postCards"></div>
+
+</body>
+</html>
